@@ -1,4 +1,4 @@
-// Get elements
+
 const countEl = document.getElementById('count');
 const increaseBtn = document.getElementById('increase');
 const decreaseBtn = document.getElementById('decrease');
